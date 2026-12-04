@@ -1,0 +1,75 @@
+Noto-Forest Source Available License 1.0
+Character Motion Studio
+Effective: 2026-12-05
+
+Copyright (c) 2026 Noto-Forest, to the extent copyright subsists
+and is held by Noto-Forest. All rights not expressly granted are reserved.
+
+1. Scope
+This license covers the Noto-Forest-owned software and project documentation
+in this repository ("Software"). It excludes third-party components and
+character, logo and other brand assets, which have separate terms.
+See ASSET_LICENSE.md and THIRD_PARTY_NOTICES.md.
+
+2. Permissions
+Subject to these terms, Noto-Forest grants a nonexclusive, worldwide,
+royalty-free license, under rights it controls, to:
+(a) view, study and evaluate the Software;
+(b) run the Software locally or use the official hosted tool to create
+    content for personal, educational or commercial purposes, including
+    internal business use and paid client deliverables;
+(c) copy and modify the Software for private use, including internal
+    business use by the same person or organization, without offering the
+    Software itself to customers or other third parties;
+(d) fork the repository on GitHub and submit proposed changes through
+    pull requests for review, subject to GitHub's terms. This permission
+    does not authorize operating a separate public service or distributing
+    modified software outside the permitted GitHub functionality.
+Retain applicable copyright and license notices in permitted copies.
+
+3. Uses requiring separate written permission
+Except as expressly permitted above, do not redistribute or sublicense
+the Software, sell or license copies of it, incorporate it into a product
+distributed or offered to third parties, or operate it (modified or
+unmodified) as a separately hosted service for third parties, whether
+paid or free. Internal content production and delivery of generated
+content alone are not restricted by this section.
+Contact Noto-Forest via https://noto-forest.com/ for separate permission.
+
+4. User content and output
+This license imposes no additional restriction on commercial or
+noncommercial use of output generated from materials for which users
+hold the necessary rights. It does not grant rights in input materials,
+third-party content, or Noto-Forest brand assets. See TERMS_OF_USE.md
+and ASSET_LICENSE.md.
+
+5. Contributions
+Submitting a proposal for review does not by itself assign ownership
+or grant unrestricted relicensing rights. Before accepting external code,
+Noto-Forest will obtain and document appropriate contribution permissions
+where necessary. Contributors must have authority to submit their changes.
+
+6. Limitations
+Nothing in this license restricts rights provided by applicable law or
+permissions granted by GitHub's terms, including permitted viewing and
+forking within GitHub. It does not claim exclusive rights in material
+that is not legally protected, and does not license any third-party
+rights. This is a source-available license, not an OSI-approved
+open-source license.
+
+7. Warranty and liability
+To the extent permitted by applicable law, the Software is provided
+as is, without express or implied warranties, including fitness for a
+particular purpose, accuracy and noninfringement. To the extent permitted
+by applicable law, Noto-Forest is not liable for losses arising from
+use or inability to use the Software. Nothing excludes liability that
+cannot lawfully be excluded or limited.
+
+8. Breach and versions
+Permissions under this license terminate upon material breach if not
+remedied within 30 days after notice. Statutory rights remain unaffected.
+New versions may be offered under different terms; this does not
+retroactively revoke permissions validly granted for earlier versions.
+
+The English text above governs this software license. The README provides
+a Japanese summary for convenience.
