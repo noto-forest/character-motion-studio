@@ -50,3 +50,9 @@
 - 決定: 独自条件を採用。個人・法人のコンテンツ制作（商用含む）、学習、私的改変、GitHub上のForkを許可し、第三者向けのソフトウェア提供を個別許諾とする。LEAFと第三者ライブラリは別条件。
 - 帰結: 利用者への負担を抑え、派生サービスの許諾管理を維持する。法令・GitHub規約上の権利を妨げない。著作権の成立や法的有効性は個別判断であり、専門家レビューは未実施。外部貢献の受入時に必要な権利を確認する。
 - 参照: [LICENSE](../LICENSE)、[ASSET_LICENSE](../ASSET_LICENSE.md)、[TERMS_OF_USE](../TERMS_OF_USE.md)、[THIRD_PARTY_NOTICES](../THIRD_PARTY_NOTICES.md)。
+
+## ADR-009 — 背景除去の試験実装
+- 状態: Accepted（試験採用、実機検証待ち）
+- 決定: studioludens/birefnet-lite-512 revision 18d56c5、Transformers.js 3.8.1。WebGPU fp16、明示選択WASM fp32。元画像保持、比較後に適用、既存アルファを保持。
+- 理由: 1024pxモデルのメモリ負荷を避け、MIT表記のモデルで端末内処理を試す。初回取得は約99/192MBとライブラリ。WebGPU失敗時の大容量自動取得は避ける。
+- 制約: 推論は未実機検証。マスク手動編集は次段階。モデルカードとライセンスは第三者通知参照。

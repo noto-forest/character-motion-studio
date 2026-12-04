@@ -41,8 +41,13 @@ SOFTWARE.
 ## Browser APIs and future models
 
 Canvas, WebGL, WebCodecs and MediaRecorder are browser APIs, not bundled
-third-party libraries. AI background removal models and related libraries
-have not been adopted. Before adoption, review exact versions, license
+third-party libraries. AI background removal dependencies are listed below. Before adoption, review exact versions, license
 compatibility, attribution and redistribution obligations. Add notices here
 and preserve upstream license files where required. Codec patent and other
 third-party rights are not granted by this notice.
+
+## AI background removal (v0.3.0)
+
+- Transformers.js 3.8.1 — Apache-2.0; https://github.com/huggingface/transformers.js ; https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.8.1/LICENSE . Runtime loaded via jsDelivr, not vendored.
+- ONNX Runtime Web — MIT; https://github.com/microsoft/onnxruntime/blob/main/LICENSE ; transitive runtime dependency of Transformers.js, not vendored. Upstream dependency notices apply.
+- studioludens/birefnet-lite-512, revision 18d56c5 — MIT as stated in the model card; https://huggingface.co/studioludens/birefnet-lite-512 ; based on ZhengPeng7/BiRefNet_lite, https://huggingface.co/ZhengPeng7/BiRefNet_lite . Model weights downloaded directly from Hugging Face, not redistributed here. Attribution: Studio Ludens (ONNX export), BiRefNet authors (Zheng et al., 2024). Upstream license terms apply independently.
