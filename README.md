@@ -4,7 +4,7 @@ Noto-Forest が開発する、1枚のイラストから待機モーションを�
 
 **[アプリを開く](https://noto-forest.github.io/character-motion-studio/)** ｜ [Noto-Forest](https://noto-forest.com/)
 
-現在の実装: **v0.3.0**（2026-12-05時点、最新機能のiPhone実機検証待ち）
+現在の実装: **v0.3.1**（2026-12-05時点、最新機能のiPhone実機検証待ち）
 
 <img src="leaf-sample.png" alt="標準サンプルキャラクター LEAF" width="200">
 
@@ -65,3 +65,6 @@ Noto-Forest が開発する、1枚のイラストから待機モーションを�
 - [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md): 外部ライブラリ
 
 GitHubの規約および法令上の権利を制限するものではありません。詳細は各文書を参照してください。個別許諾の問い合わせは [Noto-Forest](https://noto-forest.com/) へ。
+
+## AIモデル管理
+背景除去の前にモデル管理からFP16（WebGPU）またはFP32（WASM）を取得してください。保存状態・進捗・個別削除・永続保存要求に対応。保存済みファイルを再利用し、推論時にモデルの自動取得は行いません。実行ライブラリは別途通信が必要です。ローカルファイル登録・バックアップは次段階です。

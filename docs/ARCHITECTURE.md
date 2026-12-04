@@ -1,4 +1,4 @@
-# Architecture — v0.3.0
+# Architecture — v0.3.1
 
 ## 構成
 
@@ -59,3 +59,6 @@ WebGL利用不可・描画失敗時はCanvas 2Dに切り替える。プレビュ
 
 ## AI背景除去（試験版）
 元画像Canvas（長辺最大1200px）→ RawImage → 512×512前処理 → BiRefNet ONNX logits → sigmoid → 元作業画像寸法に補間 → 既存alphaとの乗算 → 比較 → 明示適用。モデルとライブラリはボタン操作時のみ取得。WebGPU fp16を優先し、WASM fp32は選択可能。元画像を保存したまま復元可能。動画生成と同時実行しない。モデル実行と実機性能は未確認。
+
+## モデル管理
+MODEL_REGISTRYにモデルID、revision、精度、必要ファイルを定義。Cache API transformers-cacheを実ストレージとし、Hugging Face resolve URLで照合。ストリーム取得・中止・個別削除・共有設定保持、StorageManagerのestimate/persistを使用。推論はlocal_files_onlyでモデルの再取得を禁止する。ライブラリ・WASMは通信が必要な場合がある。存在確認は暗号学的整合性検証ではない。
