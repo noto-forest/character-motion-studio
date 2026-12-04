@@ -1,4 +1,4 @@
-# Architecture — v0.3.3
+# Architecture — v0.3.3a
 
 ## 構成
 
@@ -68,3 +68,5 @@ MODEL_REGISTRYにモデルID、revision、精度、必要ファイルを定義�
 
 ## UIシェル
 共通プレビューと4つのタブパネルをDOM内に保持し、hidden属性で切り替える。既存入力要素・ID・イベント処理を保持し、タブ切替で状態を再生成しない。CSS変数による配色、メディアクエリによるレイアウト、aria-selectedとキーボード操作に対応。
+
+タブバーはレイアウトの外側に置き、CSS stickyとResizeObserverによる高さ計測でプレビューとの重なりを防ぐ。
