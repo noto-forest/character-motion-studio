@@ -1,4 +1,4 @@
-# Architecture — v0.3.1
+# Architecture — v0.3.2
 
 ## 構成
 
@@ -62,3 +62,6 @@ WebGL利用不可・描画失敗時はCanvas 2Dに切り替える。プレビュ
 
 ## モデル管理
 MODEL_REGISTRYにモデルID、revision、精度、必要ファイルを定義。Cache API transformers-cacheを実ストレージとし、Hugging Face resolve URLで照合。ストリーム取得・中止・個別削除・共有設定保持、StorageManagerのestimate/persistを使用。推論はlocal_files_onlyでモデルの再取得を禁止する。ライブラリ・WASMは通信が必要な場合がある。存在確認は暗号学的整合性検証ではない。
+
+## ローカルモデル入出力
+ファイル選択→モデルレジストリに照合→簡易形式検証→Cache APIの不足キーに保存→保存状態更新。バックアップは保存済みResponseをファイルごとにBlob化し、ユーザー操作で保存する。公式ハッシュ未検証。ファイルは外部へ送信しない。
