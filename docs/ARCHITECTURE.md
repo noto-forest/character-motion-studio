@@ -1,4 +1,4 @@
-# Architecture — v0.3.4a
+# Architecture — v0.3.4b
 
 ## 構成
 
@@ -75,3 +75,6 @@ MODEL_REGISTRYにモデルID、revision、精度、必要ファイルを定義�
 元画像RGBAと独立したUint8ClampedArrayマスクを保持。ブラシは距離・硬さに応じて0または255へ補間。ストローク間を補間し、履歴は最大12件。640×640の編集Canvasで表示変換と入力座標を逆変換する。透過結果は元alpha×マスク/255。適用時は既存の背景除去経路に渡す。手動PNG保存は適用不要。実機性能未確認。
 
 比較用サンプルはmakeLeafTestで元PNGと同じ寸法のCanvasに固定背景を描画してから等倍合成する。森背景は固定シードで再現可能。通常のloadImage経由で取り込む。
+
+## 内部精度評価
+固定PNGから正解alpha、makeLeafTestから入力を生成して同じ作業寸法に縮小。inferBGのマスクをevalMaskで評価。分母ゼロの率はnull。初期化時間と前後処理込み時間を別記録。最大100行をメモリ保持しJSON/CSVに出力、差分は最新試験のみ表示。通常編集のsrc/pts/resultMaskは変更しない。実推論未検証。
